@@ -2,6 +2,30 @@
 
 Release notes in every supported language are at https://projectcinders.com/en/changelog/.
 
+## 0.4.4
+
+- Settings rows no longer draw over the help text and button hints at the bottom of the screen.
+
+## 0.4.3
+
+Easier theme access.
+
+- Settings → Look: themes, backgrounds and the screensaver now have their own category.
+- Install access moved to Settings → System, next to Get apps.
+- Focused items no longer clip at the top and bottom of Settings lists.
+
+## 0.4.2
+
+- The top Quick Settings tiles no longer clip when highlighted.
+
+## 0.4.1
+
+Fixes and remote shortcut options.
+
+- Get apps: fixed APK signature checks on older Android versions and updated TV Bro.
+- Choose how the remote opens Quick Settings: press Menu, hold Menu or hold Back (Settings → Quick Settings).
+- Fixed the Eye Protection, 3D, Light and Color temperature shortcuts. Dynamic Black Level Enhancement is now labeled DBLE.
+
 ## 0.4.0
 
 Make Project Cinders yours.
