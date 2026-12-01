@@ -2,6 +2,13 @@
 
 Release notes in every supported language are at https://projectcinders.com/en/changelog/.
 
+## 0.4.5
+
+Compatibility fixes for more XGIMI models.
+
+- On projectors without an adjustable iris, Iris shows as unavailable instead of a wrong value, and Laser brightness can be changed.
+- Report a problem no longer hides firmware and app version numbers, and includes recent Get apps errors.
+
 ## 0.4.4
 
 - Settings rows no longer draw over the help text and button hints at the bottom of the screen.
