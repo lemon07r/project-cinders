@@ -2,6 +2,15 @@
 
 Release notes in every supported language are at https://projectcinders.com/en/changelog/.
 
+## 0.4.6
+
+Home and the remote shortcut stay set.
+
+- Choosing Project Cinders as Home now sticks on slower projectors instead of switching back to XGIMI Home.
+- The Quick settings remote shortcut turns itself back on after the projector closes Project Cinders in the background. After updating, open Quick settings remote shortcut once and make sure it's on.
+- Network ADB stays on until the next restart once turned on.
+- Send feedback or report a problem includes Home and shortcut status.
+
 ## 0.4.5
 
 Compatibility fixes for more XGIMI models.
