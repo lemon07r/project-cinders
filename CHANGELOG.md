@@ -2,6 +2,16 @@
 
 Release notes in every supported language are at https://projectcinders.com/en/changelog/.
 
+## 0.4.7
+
+Sharper backgrounds and more fixes for the remote shortcut.
+
+- The Quick settings remote shortcut turns itself back on in more cases, for example after the projector is turned off and on.
+- The built-in backgrounds are sharper, and Solar arches has a new, higher-resolution image.
+- Settings shows the app version next to the Project Cinders name and under System → Updates.
+- Get apps notes that typing with the remote may not work in Obtainium and Discoverium. Flicky works with the remote.
+- Send feedback or report a problem includes more detail about Home and the shortcut.
+
 ## 0.4.6
 
 Home and the remote shortcut stay set.
