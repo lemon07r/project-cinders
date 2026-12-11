@@ -2,6 +2,15 @@
 
 Release notes in every supported language are at https://projectcinders.com/en/changelog/.
 
+## 0.4.8
+
+Home and the remote shortcut now stay set.
+
+- If the projector clears the "Always" choice for Home, Project Cinders sets itself as Home again on its own.
+- If the projector closes Project Cinders and the Quick settings remote shortcut turns off, the shortcut turns itself back on within about a minute.
+- Home uses less memory while another app is open.
+- Send feedback or report a problem includes system diagnostics, such as system settings, memory, running system processes and recent system logs. Names of apps you installed and device identifiers are left out.
+
 ## 0.4.7
 
 Sharper backgrounds and more fixes for the remote shortcut.
