@@ -2,6 +2,15 @@
 
 Release notes in every supported language are at https://projectcinders.com/en/changelog/.
 
+## 0.4.9
+
+Sending a report works again.
+
+- Send feedback or report a problem now shows the report ID and a QR code again, so you can add a message, contact details or photos from your phone. Before, it could say the report wasn’t sent even though it was.
+- The screens with a QR code no longer turn completely white.
+- Sending a report works better on slow Wi-Fi.
+- Reports remove more private values from system settings, and include details that help add support for more XGIMI models.
+
 ## 0.4.8
 
 Home and the remote shortcut now stay set.

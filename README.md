@@ -20,6 +20,8 @@ No root needed. It never touches calibration, white balance, EDID, factory menus
 
 ## Compatibility
 
+Requires **Android 11 or later**. Projectors with an older version, such as Android 9, report an invalid installation package.
+
 Built for XGIMI projectors, with native support for the **RS30 Pro Flagship Edition** and similar models. Other XGIMI models are in early access: the app reads each projector's controls from its firmware, so try it free for 7 days and check **System → Compatibility** before you buy.
 
 Own a different model? A [compatibility report](../../issues/new?template=compatibility.yml) helps a lot.
